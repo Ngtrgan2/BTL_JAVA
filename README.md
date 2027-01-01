@@ -1,6 +1,6 @@
 # AN Luxury — Website Thương Mại Điện Tử Trang Sức Cao Cấp
 
-Nền tảng thương mại điện tử full-stack cho cửa hàng trang sức cao cấp **AN Luxury**, xây dựng bằng **Node.js thuần (HTTP module)**, **MongoDB**, **Socket.IO** và tích hợp trợ lý tư vấn **AI (Google Gemini)**.
+Bài tập lớn bộ môn JavaScript và lập trình Web, Nền tảng thương mại điện tử full-stack cho cửa hàng trang sức cao cấp **AN Luxury**, xây dựng bằng **Node.js thuần (HTTP module)**, **MongoDB**, **Socket.IO** và tích hợp trợ lý tư vấn **AI (Google Gemini)**.
 
 ## Tính năng nổi bật
 
