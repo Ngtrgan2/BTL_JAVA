@@ -1,4 +1,4 @@
-const { connectDB } = require('./db');
+const { connectDB } = require('../../db');
 
 const categories = [
     { id: 'nhan', name: 'Nhẫn', images: ['/images/product-ring.png', '/images/products/soleil-main.png'] },

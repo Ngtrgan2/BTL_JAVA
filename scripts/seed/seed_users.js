@@ -1,4 +1,4 @@
-const { connectDB } = require('./db');
+const { connectDB } = require('../../db');
 const bcrypt = require('bcryptjs');
 
 const lastNames = ['Nguyễn', 'Trần', 'Lê', 'Phạm', 'Hoàng', 'Huỳnh', 'Phan', 'Vũ', 'Võ', 'Đặng', 'Bùi', 'Đỗ', 'Hồ', 'Ngô', 'Dương', 'Lý'];

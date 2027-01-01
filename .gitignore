@@ -1,7 +1,22 @@
+# Dependencies
 node_modules/
+
+# Environment variables
 .env
-.DS_Store
+.env.*
+!.env.example
+
+# Logs & OS files
 *.log
-package-lock.json
+.DS_Store
+Thumbs.db
+
+# Build / temporary / local tool files
+__pycache__/
+*.pyc
+scratch/
+.agent/
 *.rar
 *.pdf
+products_backup.json
+package-lock.json
